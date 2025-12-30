@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My App – Download</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Inter',sans-serif;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#e0f7fa;
+  overflow:hidden;
+  color:#000;
+}
+.glass{
+  position:relative;
+  z-index:2;
+  width:94%;
+  max-width:420px;
+  padding:34px 26px 30px;
+  border-radius:30px;
+  background:linear-gradient(180deg,rgba(255,255,255,.95),rgba(255,255,255,.85));
+  backdrop-filter:blur(20px) saturate(180%);
+  box-shadow:0 15px 40px rgba(0,0,0,.25);
+  text-align:center;
+}
+.app-icon{
+  width:96px;height:96px;border-radius:28px;margin:0 auto 16px;
+  background:linear-gradient(135deg,#fff,#b2ebf2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:38px;font-weight:700;color:#0f172a;
+  box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+h1{text-align:center;margin:6px 0 4px;font-size:24px} 
+.subtitle{text-align:center;font-size:14px;opacity:.85;margin-bottom:10px}
+
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0} 
+.meta div{background:linear-gradient(180deg,#fff,#b2ebf2);border-radius:16px;padding:12px 8px;text-align:center;font-size:13px;box-shadow:0 8px 20px rgba(0,0,0,.25)} 
+.meta span{display:block;margin-top:6px;font-size:12px;opacity:.85}
+
+.download{ display:block;width:100%;padding:18px 0;border-radius:22px; background:linear-gradient(135deg,#ffffff,#b2ebf2); color:#0f172a;text-decoration:none;font-size:18px;font-weight:600;text-align:center; box-shadow:0 12px 25px rgba(0,0,0,.25); transition:transform .2s ease,box-shadow .2s ease; } 
+.download:hover{ transform:translateY(-2px); box-shadow:0 18px 35px rgba(0,0,0,.35); } 
+.update{margin-top:14px;text-align:center;font-size:12px;color:#555} 
+footer{text-align:center;margin-top:22px;font-size:12px;opacity:.6} 
+</style>
+</head>
+<body>
+<div class="glass">
+  <div class="app-icon">A</div>
+  <h1>My App</h1>
+  <div class="subtitle">Premium • Smooth • Secure</div>
+  <div class="meta">
+    <div>Version<span>1.2.0</span></div>
+    <div>Size<span>18 MB</span></div>
+    <div>Android<span>7.0+</span></div>
+  </div>
+  <a class="download" href="apk/myapp-v1.2.apk" download>Download APK</a>
+  <div class="update">✔ Latest version available</div>
+  <footer>© 2025 My App</footer>
+</div>
+</body>
+</html>
